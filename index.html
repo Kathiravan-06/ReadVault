@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>ReadVault</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    <div class="navbar">
+        <h1>ReadVault</h1>
+
+    </div>
+
+    <div class="container">
+        <div class="book-container">
+            <h2>The Last Leaf</h2>
+            <h5>O. Henry</h5>
+            <p>Two friends, Sue and Johnsy, lived together. Johnsy became very sick and believed she would die when the last leaf fell from a vine outside her window.
+
+An old artist named Behrman secretly painted a leaf on the wall during a storm so it looked real. Seeing the leaf never fall, Johnsy regained hope and recovered.
+
+Sadly, Behrman caught pneumonia while painting in the rain and died. His painted leaf became his greatest masterpiece.
+
+Moral: Hope can save lives, and selfless kindness is the greatest art.</p>
+            <button onclick="deletebook(event)">Delete</button>
+        </div>
+    
+    </div>
+
+    <div class="popup-overlay"></div>
+    <div class="popup-box">
+        <h2>Add Book</h2>
+        <form>
+            <input type="text" placeholder="Book Title" id="book-title-input">
+            <input type="text" placeholder="Book Author" id="book-author-input">
+            <textarea placeholder="short Description" id="book-description-input"></textarea>
+            <button id="add-book">Add</button>
+            <button id="cancel-popup">Cancel</button>
+        </form>
+    </div>
+
+    <button class="add-button"id="add-popup-button">+</button>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
